@@ -1,0 +1,22 @@
+*.bin
+*.exe
+*.log
+*.local
+*.mp3
+__pycache__/
+build/
+node_modules/
+wifi/key.h
+wifi/host.txt
+wifi/library/
+wifi/compressed/
+
+# Local tools and checks for the already paired physical board.
+/firmware/install.py
+/wifi/install.py
+/display-fix/install.py
+/display-fix/sha256.txt
+/offline/install.py
+/offline/hide-button.py
+/offline/boot-check.py
+/offline/hide-button.sha256
